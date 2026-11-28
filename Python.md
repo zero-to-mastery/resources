@@ -96,3 +96,5 @@
 - [Learn Python with a AI Chatbot](https://aigents.co/learn) You don't need to spend hundreds of dollars on courses, books, and mentors. With this platform you can teach yourself Data Science and Python for free! All the resources & tools you need to learn Data Science by yourself. With GPT-powered explanations and Q&A.
 
 - [Python Novice to Pythonista](https://www.learningpeople.com/uk/courses/python-novice-to-pythonista/) Master Python skills from beginner to expert with Learning People’s Python course. Can be studied online and comes with certification on completion.
+
+- [PythonTutorial.org](https://pythontutorial.org/): Free Python tutorials with runnable examples, from the basics and OOP to the standard library and asyncio, plus an error reference that explains common tracebacks (ModuleNotFoundError, KeyError, AttributeError and more) and how to fix them.
