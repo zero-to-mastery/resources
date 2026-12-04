@@ -11,6 +11,7 @@ Resources on how to interact your code with existing APIs.
 - [TutorialsPoint API guide](https://www.tutorialspoint.com/application-programming-interface-api): An overview of how API's work
 - [SerpApi](https://serpapi.com/): A collection of many useful APIs like Google search API, Google maps API, YouTube search API, and many more.
 - [SearchApi](https://www.searchapi.io/): a collection of search APIs including Google, Google Scholar, Google Trends, Google Jobs, and YouTube transcripts. Has native LangChain integrations.
+- [Free LLM API Hub](https://freellmapihub.com/): A no-auth JSON API and CSV listing free-tier and trial-credit LLM API providers, each entry dated and sourced.
 
 ## General user guides
 
