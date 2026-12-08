@@ -94,6 +94,8 @@ Things to look for if your editor has implementations for them. They will make y
 
 - [OneCompiler.com](https://onecompiler.com/): An online compiler that allows you to write, run, and share code in over 70 programming languages and databases.
 
+- [OnlineCompiler.io](https://onlinecompiler.io/online-compiler): A free online compiler for 46 languages, with an API that runs code and checks it against test cases.
+
 ---
 
 ## Chrome Extensions
