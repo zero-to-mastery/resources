@@ -11,6 +11,7 @@ Resources on how to interact your code with existing APIs.
 - [TutorialsPoint API guide](https://www.tutorialspoint.com/application-programming-interface-api): An overview of how API's work
 - [SerpApi](https://serpapi.com/): A collection of many useful APIs like Google search API, Google maps API, YouTube search API, and many more.
 - [SearchApi](https://www.searchapi.io/): a collection of search APIs including Google, Google Scholar, Google Trends, Google Jobs, and YouTube transcripts. Has native LangChain integrations.
+- [AllRatesToday](https://allratestoday.com/open-api/): Exchange rate API with ECB reference rates for about 30 currencies as JSON, no key needed. A free key adds mid-market rates for 160+ currencies.
 
 ## General user guides
 
