@@ -11,6 +11,7 @@ Resources on how to interact your code with existing APIs.
 - [TutorialsPoint API guide](https://www.tutorialspoint.com/application-programming-interface-api): An overview of how API's work
 - [SerpApi](https://serpapi.com/): A collection of many useful APIs like Google search API, Google maps API, YouTube search API, and many more.
 - [SearchApi](https://www.searchapi.io/): a collection of search APIs including Google, Google Scholar, Google Trends, Google Jobs, and YouTube transcripts. Has native LangChain integrations.
+- [Health Vietnam API & Remote MCP](https://github.com/healthvietnam/healthvietnam.com): Free, zero-auth OpenAPI 3.1 medical search and knowledge-graph API, Streamable HTTP Remote MCP server, 5 installable `SKILL.md` clinical/nutrition skills, 16 browser-private WHO Asia-Pacific calculators, and a 15-language health directory.
 
 ## General user guides
 
