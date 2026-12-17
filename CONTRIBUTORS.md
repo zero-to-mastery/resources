@@ -44,6 +44,7 @@ This is a list showing the GitHub usernames of all who have contributed to this 
 - [@royranger](https://github.com/royranger)
 - [@StephenStephens](https://github.com/StephenStephens)
 - [@YoucefBnm](https://github.com/YoucefBnm)
+- [@LanternW](https://github.com/LanternW)
 - [@pulamusic](https://github.com/pulamusic)
 - [@bloobloons](https://github.com/bloobloons)
 - [@2jiwon](https://github.com/2jiwon)
