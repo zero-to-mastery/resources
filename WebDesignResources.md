@@ -64,6 +64,8 @@
 
 - [TinyPNG](https://tinypng.com/): An online tool that can compress PNGs and JPGs to reduce filesize. Also available as Photoshop and Wordpress Plugin.
 
+- [SpokesX Video Safe-Zone & Caption Tools](https://www.spokesx.com/tools): Free browser-based utilities for checking 9:16/16:9 video UI safe zones, HTML5 WebVTT/SRT subtitle readability, and script pacing without login.
+
 - [unDraw](https://undraw.co/): Free vector illustrations that can be downloaded in SVG or PNG format.
 
 - [Unsplash](https://unsplash.com/): Free stock photos, all in JPEG format.
