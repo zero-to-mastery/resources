@@ -70,6 +70,7 @@
 
 - [C programming](https://www.codeforhunger.com/2020/12/Learn%20C%20programming%20in%20easy%20way%20%20codeforhunger.html): free with lot of examples and their solutions.
 - [Pixelicious](https://www.pixelicious.xyz): convert any of your images into pixel style, it is powered by machine learning and works great.
+- [BlenderAPI 3D & Render Glossary](https://blenderapi.com/render-glossary): Free reference for 3D rendering terms (path tracing, PBR materials, color management, file formats) with Blender menu paths and in-browser tools for depth of field, normal maps, and color temperature.
 
 
 
