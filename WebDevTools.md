@@ -202,4 +202,5 @@ Things to look for if your editor has implementations for them. They will make y
 
 - [Pyrexp](https://pythonium.net/regex): An online tool for testing and visualizing Regular Expressions.
 - [Nutilz](https://nutilz.com/): Free browser-based developer utilities including regex tester, JSON formatter, converters, and generators. No account or installation required.
+- [Prism](https://thamaraiselvans2005.github.io/prism/): Explore how a checkout label fits at different text sizes, then compare two translation files for missing variables.
 
