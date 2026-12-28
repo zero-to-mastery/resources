@@ -202,4 +202,5 @@ Things to look for if your editor has implementations for them. They will make y
 
 - [Pyrexp](https://pythonium.net/regex): An online tool for testing and visualizing Regular Expressions.
 - [Nutilz](https://nutilz.com/): Free browser-based developer utilities including regex tester, JSON formatter, converters, and generators. No account or installation required.
+- [MCP directory lookup](https://agentparts.dev/data/mcp-discovery/): Check the expected URLs for a Model Context Protocol server in four directories. Compare 48 saved examples or check a sitemap locally in your browser.
 
