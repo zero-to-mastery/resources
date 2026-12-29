@@ -144,6 +144,8 @@
 
 - [pppalette](https://fffuel.co/pppalette/): A friendly color palette generator.
 
+- [ColorXprez](https://colorxprez.com): A free color palette generator, WCAG AA/AAA contrast checker, browser-based image color extractor, and curated palettes.
+
 ## Icons &amp; Graphics
 
 - [CONVERTICO](https://convertico.com/): A free online PNG to ICO file converter.
