@@ -76,10 +76,10 @@
 
 - [Medium Article](https://medium.com/swlh/interview-preparation-that-helped-me-get-multiple-offers-during-the-lockdown-54675bae8bed): Medium article about interview experience.
 
--[Edabit](https://edabit.com): A beginner friendly platform for starting out with code challenges.
+- [Edabit](https://edabit.com): A beginner friendly platform for starting out with code challenges.
 
--[Coding Bat](https://codingbat.com/java): A beginner friendly platform to start out programming challenges in Java and/or Python!
+- [Coding Bat](https://codingbat.com/java): A beginner friendly platform to start out programming challenges in Java and/or Python!
 
--[InterviewBit](https://www.interviewbit.com/): Practice problems and interview preparation. Includes mock interview practice, etc. 
+- [InterviewBit](https://www.interviewbit.com/): Practice problems and interview preparation. Includes mock interview practice, etc.
 
 - [FrontendAtlas](https://frontendatlas.com/coding): Practice frontend coding interview challenges across JavaScript, React, Angular, Vue, HTML, and CSS, with selected challenges available free without an account.
