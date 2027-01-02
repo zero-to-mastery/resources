@@ -202,4 +202,5 @@ Things to look for if your editor has implementations for them. They will make y
 
 - [Pyrexp](https://pythonium.net/regex): An online tool for testing and visualizing Regular Expressions.
 - [Nutilz](https://nutilz.com/): Free browser-based developer utilities including regex tester, JSON formatter, converters, and generators. No account or installation required.
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad): Free, open-source native Rust workspace for running OpenCode AI coding agents across projects, parallel git worktrees, and scheduled Missions on Windows, macOS, Linux, Android, iOS, and Web.
 
